@@ -1,0 +1,2 @@
+# Sc-Ti3C2O2
+Sc-Ti3C2O2-POSCAR
